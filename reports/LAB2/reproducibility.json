@@ -1,0 +1,20 @@
+{
+  "full_vs_chunks": {
+    "max_abs_score_diff": 0.0,
+    "prediction_disagreement": 0.0,
+    "max_metric_diff": 0.0,
+    "status": "PASS"
+  },
+  "repeat_chunks": {
+    "max_abs_score_diff": 0.0,
+    "prediction_disagreement": 0.0,
+    "max_metric_diff": 0.0,
+    "status": "PASS",
+    "run_id": "bc70ca48889c4a2181ff9a6636fe36dd"
+  },
+  "memory_scaling": {
+    "delta_growth_mib": 0.296875,
+    "tolerance_mib": 32.0,
+    "status": "PASS"
+  }
+}

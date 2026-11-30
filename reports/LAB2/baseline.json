@@ -1,0 +1,163 @@
+{
+  "name": "majority_baseline",
+  "mode": "baseline",
+  "run_id": "a48482c3074e49d1bfaa4a5b6476724d",
+  "metrics": [
+    {
+      "metric": "accuracy",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "macro_f1",
+      "value": 0.1,
+      "ci_low": 0.1,
+      "ci_high": 0.1
+    },
+    {
+      "metric": "macro_precision",
+      "value": 0.0625,
+      "ci_low": 0.0625,
+      "ci_high": 0.0625
+    },
+    {
+      "metric": "macro_recall",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "macro_pr_auc_ap",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "macro_roc_auc_ovr",
+      "value": 0.5,
+      "ci_low": 0.5,
+      "ci_high": 0.5
+    },
+    {
+      "metric": "precision_World",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "recall_World",
+      "value": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0
+    },
+    {
+      "metric": "f1_World",
+      "value": 0.4,
+      "ci_low": 0.4,
+      "ci_high": 0.4
+    },
+    {
+      "metric": "ap_World",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "roc_auc_World",
+      "value": 0.5,
+      "ci_low": 0.5,
+      "ci_high": 0.5
+    },
+    {
+      "metric": "precision_Sports",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "recall_Sports",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "f1_Sports",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "ap_Sports",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "roc_auc_Sports",
+      "value": 0.5,
+      "ci_low": 0.5,
+      "ci_high": 0.5
+    },
+    {
+      "metric": "precision_Business",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "recall_Business",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "f1_Business",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "ap_Business",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "roc_auc_Business",
+      "value": 0.5,
+      "ci_low": 0.5,
+      "ci_high": 0.5
+    },
+    {
+      "metric": "precision_SciTech",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "recall_SciTech",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "f1_SciTech",
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "metric": "ap_SciTech",
+      "value": 0.25,
+      "ci_low": 0.25,
+      "ci_high": 0.25
+    },
+    {
+      "metric": "roc_auc_SciTech",
+      "value": 0.5,
+      "ci_low": 0.5,
+      "ci_high": 0.5
+    }
+  ]
+}

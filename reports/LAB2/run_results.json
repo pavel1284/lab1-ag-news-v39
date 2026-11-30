@@ -1,0 +1,1003 @@
+{
+  "final": [
+    {
+      "name": "full",
+      "mode": "full",
+      "kind": "final",
+      "run_id": "be52ef115de3435587b71dce732a981b",
+      "alpha": 1e-05,
+      "seeded": true,
+      "volume": 1,
+      "memory": {
+        "seconds": 13.06254070007708,
+        "peak_rss_mib": 373.125,
+        "baseline_rss_mib": 234.453125,
+        "delta_rss_mib": 138.671875
+      },
+      "validation": {
+        "accuracy": 0.9137916666666667,
+        "macro_f1": 0.9135977196028429,
+        "macro_precision": 0.9137966219401592,
+        "macro_recall": 0.9137916666666667,
+        "macro_pr_auc_ap": 0.9486932082813745,
+        "macro_roc_auc_ovr": 0.9794992870370371,
+        "precision_World": 0.9363335077620792,
+        "recall_World": 0.8946666666666667,
+        "f1_World": 0.9150259950566777,
+        "ap_World": 0.9545948148705141,
+        "roc_auc_World": 0.9732296296296296,
+        "precision_Sports": 0.9503786048010311,
+        "recall_Sports": 0.9831666666666666,
+        "f1_Sports": 0.9664946342262636,
+        "ap_Sports": 0.9806949616676337,
+        "roc_auc_Sports": 0.9954971759259261,
+        "precision_Business": 0.8830800066811425,
+        "recall_Business": 0.8811666666666667,
+        "f1_Business": 0.8821222991574206,
+        "ap_Business": 0.9259300674178804,
+        "roc_auc_Business": 0.9717291064814816,
+        "precision_SciTech": 0.885394368516384,
+        "recall_SciTech": 0.8961666666666667,
+        "f1_SciTech": 0.8907479499710097,
+        "ap_SciTech": 0.9335529891694696,
+        "roc_auc_SciTech": 0.9775412361111111
+      },
+      "model_sha256": "40931bb0f8fb62df293d098f4c1175c627443fb4019df783cce7911c6d5fce9b",
+      "parameters": null,
+      "parity": null,
+      "epochs": 3,
+      "metrics": [
+        {
+          "metric": "accuracy",
+          "value": 0.9135526315789474,
+          "ci_low": 0.9076282894736842,
+          "ci_high": 0.9196118421052631
+        },
+        {
+          "metric": "macro_f1",
+          "value": 0.9133623430630874,
+          "ci_low": 0.9073801968451108,
+          "ci_high": 0.9194882725132963
+        },
+        {
+          "metric": "macro_precision",
+          "value": 0.9135399766676141,
+          "ci_low": 0.9076413323261292,
+          "ci_high": 0.9196108658439627
+        },
+        {
+          "metric": "macro_recall",
+          "value": 0.9135526315789474,
+          "ci_low": 0.9076282894736842,
+          "ci_high": 0.9196118421052631
+        },
+        {
+          "metric": "macro_pr_auc_ap",
+          "value": 0.9449156980785408,
+          "ci_low": 0.9380157290955919,
+          "ci_high": 0.9505097643821622
+        },
+        {
+          "metric": "macro_roc_auc_ovr",
+          "value": 0.9781514773776547,
+          "ci_low": 0.97566352666205,
+          "ci_high": 0.9804408714219761
+        },
+        {
+          "metric": "precision_World",
+          "value": 0.9373626373626374,
+          "ci_low": 0.9270830455801106,
+          "ci_high": 0.947315032286946
+        },
+        {
+          "metric": "recall_World",
+          "value": 0.8978947368421053,
+          "ci_low": 0.8826184210526316,
+          "ci_high": 0.9089473684210526
+        },
+        {
+          "metric": "f1_World",
+          "value": 0.9172043010752688,
+          "ci_low": 0.907605166572558,
+          "ci_high": 0.9235798208488316
+        },
+        {
+          "metric": "ap_World",
+          "value": 0.9559270194814712,
+          "ci_low": 0.949681412363487,
+          "ci_high": 0.9607670978970825
+        },
+        {
+          "metric": "roc_auc_World",
+          "value": 0.9738991689750693,
+          "ci_low": 0.9696328347183749,
+          "ci_high": 0.9778338342566945
+        },
+        {
+          "metric": "precision_Sports",
+          "value": 0.9496439471007121,
+          "ci_low": 0.9392870999916713,
+          "ci_high": 0.9586835224354485
+        },
+        {
+          "metric": "recall_Sports",
+          "value": 0.9826315789473684,
+          "ci_low": 0.9757763157894737,
+          "ci_high": 0.988421052631579
+        },
+        {
+          "metric": "f1_Sports",
+          "value": 0.9658561821003622,
+          "ci_low": 0.958649651753134,
+          "ci_high": 0.9706302601532136
+        },
+        {
+          "metric": "ap_Sports",
+          "value": 0.9777499181356195,
+          "ci_low": 0.9698670994046518,
+          "ci_high": 0.9842549123809772
+        },
+        {
+          "metric": "roc_auc_Sports",
+          "value": 0.9949461680517082,
+          "ci_low": 0.9935788019390581,
+          "ci_high": 0.9961217843951985
+        },
+        {
+          "metric": "precision_Business",
+          "value": 0.8821975699947174,
+          "ci_low": 0.8704344432882415,
+          "ci_high": 0.8954485138004246
+        },
+        {
+          "metric": "recall_Business",
+          "value": 0.8789473684210526,
+          "ci_low": 0.8652631578947368,
+          "ci_high": 0.8936842105263157
+        },
+        {
+          "metric": "f1_Business",
+          "value": 0.8805694700764566,
+          "ci_low": 0.8701155580412732,
+          "ci_high": 0.8916622621564483
+        },
+        {
+          "metric": "ap_Business",
+          "value": 0.9178244922478864,
+          "ci_low": 0.9046179587882843,
+          "ci_high": 0.9299190005609593
+        },
+        {
+          "metric": "roc_auc_Business",
+          "value": 0.9675672206832874,
+          "ci_low": 0.9629939150507848,
+          "ci_high": 0.9725459926131117
+        },
+        {
+          "metric": "precision_SciTech",
+          "value": 0.8849557522123894,
+          "ci_low": 0.8732593855699662,
+          "ci_high": 0.8982901167058314
+        },
+        {
+          "metric": "recall_SciTech",
+          "value": 0.8947368421052632,
+          "ci_low": 0.8831052631578947,
+          "ci_high": 0.9089473684210526
+        },
+        {
+          "metric": "f1_SciTech",
+          "value": 0.8898194190002617,
+          "ci_low": 0.879624461139681,
+          "ci_high": 0.9004935895893641
+        },
+        {
+          "metric": "ap_SciTech",
+          "value": 0.9281613624491859,
+          "ci_low": 0.9155437831929943,
+          "ci_high": 0.9412261212549575
+        },
+        {
+          "metric": "roc_auc_SciTech",
+          "value": 0.9761933518005539,
+          "ci_low": 0.9727570060018468,
+          "ci_high": 0.9797892797783934
+        }
+      ],
+      "confusion": [
+        [
+          1706,
+          63,
+          77,
+          54
+        ],
+        [
+          14,
+          1867,
+          14,
+          5
+        ],
+        [
+          49,
+          19,
+          1670,
+          162
+        ],
+        [
+          51,
+          17,
+          132,
+          1700
+        ]
+      ]
+    },
+    {
+      "name": "chunks",
+      "mode": "chunks",
+      "kind": "final",
+      "run_id": "fcadec77b9be4c7280a56f3f1959e035",
+      "alpha": 1e-05,
+      "seeded": true,
+      "volume": 1,
+      "memory": {
+        "seconds": 22.48109419993125,
+        "peak_rss_mib": 241.76171875,
+        "baseline_rss_mib": 232.453125,
+        "delta_rss_mib": 9.30859375
+      },
+      "validation": {
+        "accuracy": 0.9137916666666667,
+        "macro_f1": 0.9135977196028429,
+        "macro_precision": 0.9137966219401592,
+        "macro_recall": 0.9137916666666667,
+        "macro_pr_auc_ap": 0.9486932082813745,
+        "macro_roc_auc_ovr": 0.9794992870370371,
+        "precision_World": 0.9363335077620792,
+        "recall_World": 0.8946666666666667,
+        "f1_World": 0.9150259950566777,
+        "ap_World": 0.9545948148705141,
+        "roc_auc_World": 0.9732296296296296,
+        "precision_Sports": 0.9503786048010311,
+        "recall_Sports": 0.9831666666666666,
+        "f1_Sports": 0.9664946342262636,
+        "ap_Sports": 0.9806949616676337,
+        "roc_auc_Sports": 0.9954971759259261,
+        "precision_Business": 0.8830800066811425,
+        "recall_Business": 0.8811666666666667,
+        "f1_Business": 0.8821222991574206,
+        "ap_Business": 0.9259300674178804,
+        "roc_auc_Business": 0.9717291064814816,
+        "precision_SciTech": 0.885394368516384,
+        "recall_SciTech": 0.8961666666666667,
+        "f1_SciTech": 0.8907479499710097,
+        "ap_SciTech": 0.9335529891694696,
+        "roc_auc_SciTech": 0.9775412361111111
+      },
+      "model_sha256": "40931bb0f8fb62df293d098f4c1175c627443fb4019df783cce7911c6d5fce9b",
+      "parameters": null,
+      "parity": null,
+      "epochs": 3,
+      "metrics": [
+        {
+          "metric": "accuracy",
+          "value": 0.9135526315789474,
+          "ci_low": 0.9076282894736842,
+          "ci_high": 0.9196118421052631
+        },
+        {
+          "metric": "macro_f1",
+          "value": 0.9133623430630874,
+          "ci_low": 0.9073801968451108,
+          "ci_high": 0.9194882725132963
+        },
+        {
+          "metric": "macro_precision",
+          "value": 0.9135399766676141,
+          "ci_low": 0.9076413323261292,
+          "ci_high": 0.9196108658439627
+        },
+        {
+          "metric": "macro_recall",
+          "value": 0.9135526315789474,
+          "ci_low": 0.9076282894736842,
+          "ci_high": 0.9196118421052631
+        },
+        {
+          "metric": "macro_pr_auc_ap",
+          "value": 0.9449156980785408,
+          "ci_low": 0.9380157290955919,
+          "ci_high": 0.9505097643821622
+        },
+        {
+          "metric": "macro_roc_auc_ovr",
+          "value": 0.9781514773776547,
+          "ci_low": 0.97566352666205,
+          "ci_high": 0.9804408714219761
+        },
+        {
+          "metric": "precision_World",
+          "value": 0.9373626373626374,
+          "ci_low": 0.9270830455801106,
+          "ci_high": 0.947315032286946
+        },
+        {
+          "metric": "recall_World",
+          "value": 0.8978947368421053,
+          "ci_low": 0.8826184210526316,
+          "ci_high": 0.9089473684210526
+        },
+        {
+          "metric": "f1_World",
+          "value": 0.9172043010752688,
+          "ci_low": 0.907605166572558,
+          "ci_high": 0.9235798208488316
+        },
+        {
+          "metric": "ap_World",
+          "value": 0.9559270194814712,
+          "ci_low": 0.949681412363487,
+          "ci_high": 0.9607670978970825
+        },
+        {
+          "metric": "roc_auc_World",
+          "value": 0.9738991689750693,
+          "ci_low": 0.9696328347183749,
+          "ci_high": 0.9778338342566945
+        },
+        {
+          "metric": "precision_Sports",
+          "value": 0.9496439471007121,
+          "ci_low": 0.9392870999916713,
+          "ci_high": 0.9586835224354485
+        },
+        {
+          "metric": "recall_Sports",
+          "value": 0.9826315789473684,
+          "ci_low": 0.9757763157894737,
+          "ci_high": 0.988421052631579
+        },
+        {
+          "metric": "f1_Sports",
+          "value": 0.9658561821003622,
+          "ci_low": 0.958649651753134,
+          "ci_high": 0.9706302601532136
+        },
+        {
+          "metric": "ap_Sports",
+          "value": 0.9777499181356195,
+          "ci_low": 0.9698670994046518,
+          "ci_high": 0.9842549123809772
+        },
+        {
+          "metric": "roc_auc_Sports",
+          "value": 0.9949461680517082,
+          "ci_low": 0.9935788019390581,
+          "ci_high": 0.9961217843951985
+        },
+        {
+          "metric": "precision_Business",
+          "value": 0.8821975699947174,
+          "ci_low": 0.8704344432882415,
+          "ci_high": 0.8954485138004246
+        },
+        {
+          "metric": "recall_Business",
+          "value": 0.8789473684210526,
+          "ci_low": 0.8652631578947368,
+          "ci_high": 0.8936842105263157
+        },
+        {
+          "metric": "f1_Business",
+          "value": 0.8805694700764566,
+          "ci_low": 0.8701155580412732,
+          "ci_high": 0.8916622621564483
+        },
+        {
+          "metric": "ap_Business",
+          "value": 0.9178244922478864,
+          "ci_low": 0.9046179587882843,
+          "ci_high": 0.9299190005609593
+        },
+        {
+          "metric": "roc_auc_Business",
+          "value": 0.9675672206832874,
+          "ci_low": 0.9629939150507848,
+          "ci_high": 0.9725459926131117
+        },
+        {
+          "metric": "precision_SciTech",
+          "value": 0.8849557522123894,
+          "ci_low": 0.8732593855699662,
+          "ci_high": 0.8982901167058314
+        },
+        {
+          "metric": "recall_SciTech",
+          "value": 0.8947368421052632,
+          "ci_low": 0.8831052631578947,
+          "ci_high": 0.9089473684210526
+        },
+        {
+          "metric": "f1_SciTech",
+          "value": 0.8898194190002617,
+          "ci_low": 0.879624461139681,
+          "ci_high": 0.9004935895893641
+        },
+        {
+          "metric": "ap_SciTech",
+          "value": 0.9281613624491859,
+          "ci_low": 0.9155437831929943,
+          "ci_high": 0.9412261212549575
+        },
+        {
+          "metric": "roc_auc_SciTech",
+          "value": 0.9761933518005539,
+          "ci_low": 0.9727570060018468,
+          "ci_high": 0.9797892797783934
+        }
+      ],
+      "confusion": [
+        [
+          1706,
+          63,
+          77,
+          54
+        ],
+        [
+          14,
+          1867,
+          14,
+          5
+        ],
+        [
+          49,
+          19,
+          1670,
+          162
+        ],
+        [
+          51,
+          17,
+          132,
+          1700
+        ]
+      ]
+    }
+  ],
+  "repeat": {
+    "name": "repeat_chunks",
+    "mode": "chunks",
+    "kind": "repeat",
+    "run_id": "bc70ca48889c4a2181ff9a6636fe36dd",
+    "alpha": 1e-05,
+    "seeded": true,
+    "volume": 1,
+    "memory": {
+      "seconds": 22.805790800019167,
+      "peak_rss_mib": 243.01171875,
+      "baseline_rss_mib": 233.265625,
+      "delta_rss_mib": 9.74609375
+    },
+    "validation": {
+      "accuracy": 0.9137916666666667,
+      "macro_f1": 0.9135977196028429,
+      "macro_precision": 0.9137966219401592,
+      "macro_recall": 0.9137916666666667,
+      "macro_pr_auc_ap": 0.9486932082813745,
+      "macro_roc_auc_ovr": 0.9794992870370371,
+      "precision_World": 0.9363335077620792,
+      "recall_World": 0.8946666666666667,
+      "f1_World": 0.9150259950566777,
+      "ap_World": 0.9545948148705141,
+      "roc_auc_World": 0.9732296296296296,
+      "precision_Sports": 0.9503786048010311,
+      "recall_Sports": 0.9831666666666666,
+      "f1_Sports": 0.9664946342262636,
+      "ap_Sports": 0.9806949616676337,
+      "roc_auc_Sports": 0.9954971759259261,
+      "precision_Business": 0.8830800066811425,
+      "recall_Business": 0.8811666666666667,
+      "f1_Business": 0.8821222991574206,
+      "ap_Business": 0.9259300674178804,
+      "roc_auc_Business": 0.9717291064814816,
+      "precision_SciTech": 0.885394368516384,
+      "recall_SciTech": 0.8961666666666667,
+      "f1_SciTech": 0.8907479499710097,
+      "ap_SciTech": 0.9335529891694696,
+      "roc_auc_SciTech": 0.9775412361111111
+    },
+    "model_sha256": "40931bb0f8fb62df293d098f4c1175c627443fb4019df783cce7911c6d5fce9b",
+    "parameters": null,
+    "parity": null,
+    "epochs": 3,
+    "metrics": [
+      {
+        "metric": "accuracy",
+        "value": 0.9135526315789474,
+        "ci_low": 0.9076282894736842,
+        "ci_high": 0.9196118421052631
+      },
+      {
+        "metric": "macro_f1",
+        "value": 0.9133623430630874,
+        "ci_low": 0.9073801968451108,
+        "ci_high": 0.9194882725132963
+      },
+      {
+        "metric": "macro_precision",
+        "value": 0.9135399766676141,
+        "ci_low": 0.9076413323261292,
+        "ci_high": 0.9196108658439627
+      },
+      {
+        "metric": "macro_recall",
+        "value": 0.9135526315789474,
+        "ci_low": 0.9076282894736842,
+        "ci_high": 0.9196118421052631
+      },
+      {
+        "metric": "macro_pr_auc_ap",
+        "value": 0.9449156980785408,
+        "ci_low": 0.9380157290955919,
+        "ci_high": 0.9505097643821622
+      },
+      {
+        "metric": "macro_roc_auc_ovr",
+        "value": 0.9781514773776547,
+        "ci_low": 0.97566352666205,
+        "ci_high": 0.9804408714219761
+      },
+      {
+        "metric": "precision_World",
+        "value": 0.9373626373626374,
+        "ci_low": 0.9270830455801106,
+        "ci_high": 0.947315032286946
+      },
+      {
+        "metric": "recall_World",
+        "value": 0.8978947368421053,
+        "ci_low": 0.8826184210526316,
+        "ci_high": 0.9089473684210526
+      },
+      {
+        "metric": "f1_World",
+        "value": 0.9172043010752688,
+        "ci_low": 0.907605166572558,
+        "ci_high": 0.9235798208488316
+      },
+      {
+        "metric": "ap_World",
+        "value": 0.9559270194814712,
+        "ci_low": 0.949681412363487,
+        "ci_high": 0.9607670978970825
+      },
+      {
+        "metric": "roc_auc_World",
+        "value": 0.9738991689750693,
+        "ci_low": 0.9696328347183749,
+        "ci_high": 0.9778338342566945
+      },
+      {
+        "metric": "precision_Sports",
+        "value": 0.9496439471007121,
+        "ci_low": 0.9392870999916713,
+        "ci_high": 0.9586835224354485
+      },
+      {
+        "metric": "recall_Sports",
+        "value": 0.9826315789473684,
+        "ci_low": 0.9757763157894737,
+        "ci_high": 0.988421052631579
+      },
+      {
+        "metric": "f1_Sports",
+        "value": 0.9658561821003622,
+        "ci_low": 0.958649651753134,
+        "ci_high": 0.9706302601532136
+      },
+      {
+        "metric": "ap_Sports",
+        "value": 0.9777499181356195,
+        "ci_low": 0.9698670994046518,
+        "ci_high": 0.9842549123809772
+      },
+      {
+        "metric": "roc_auc_Sports",
+        "value": 0.9949461680517082,
+        "ci_low": 0.9935788019390581,
+        "ci_high": 0.9961217843951985
+      },
+      {
+        "metric": "precision_Business",
+        "value": 0.8821975699947174,
+        "ci_low": 0.8704344432882415,
+        "ci_high": 0.8954485138004246
+      },
+      {
+        "metric": "recall_Business",
+        "value": 0.8789473684210526,
+        "ci_low": 0.8652631578947368,
+        "ci_high": 0.8936842105263157
+      },
+      {
+        "metric": "f1_Business",
+        "value": 0.8805694700764566,
+        "ci_low": 0.8701155580412732,
+        "ci_high": 0.8916622621564483
+      },
+      {
+        "metric": "ap_Business",
+        "value": 0.9178244922478864,
+        "ci_low": 0.9046179587882843,
+        "ci_high": 0.9299190005609593
+      },
+      {
+        "metric": "roc_auc_Business",
+        "value": 0.9675672206832874,
+        "ci_low": 0.9629939150507848,
+        "ci_high": 0.9725459926131117
+      },
+      {
+        "metric": "precision_SciTech",
+        "value": 0.8849557522123894,
+        "ci_low": 0.8732593855699662,
+        "ci_high": 0.8982901167058314
+      },
+      {
+        "metric": "recall_SciTech",
+        "value": 0.8947368421052632,
+        "ci_low": 0.8831052631578947,
+        "ci_high": 0.9089473684210526
+      },
+      {
+        "metric": "f1_SciTech",
+        "value": 0.8898194190002617,
+        "ci_low": 0.879624461139681,
+        "ci_high": 0.9004935895893641
+      },
+      {
+        "metric": "ap_SciTech",
+        "value": 0.9281613624491859,
+        "ci_low": 0.9155437831929943,
+        "ci_high": 0.9412261212549575
+      },
+      {
+        "metric": "roc_auc_SciTech",
+        "value": 0.9761933518005539,
+        "ci_low": 0.9727570060018468,
+        "ci_high": 0.9797892797783934
+      }
+    ],
+    "confusion": [
+      [
+        1706,
+        63,
+        77,
+        54
+      ],
+      [
+        14,
+        1867,
+        14,
+        5
+      ],
+      [
+        49,
+        19,
+        1670,
+        162
+      ],
+      [
+        51,
+        17,
+        132,
+        1700
+      ]
+    ]
+  },
+  "tuning": [
+    {
+      "name": "tune_0",
+      "mode": "full",
+      "kind": "tune",
+      "run_id": "6a01d25e85fe4a24bdbf1b44a50cf896",
+      "alpha": 1e-05,
+      "seeded": true,
+      "volume": 1,
+      "memory": {
+        "seconds": 13.865370900020935,
+        "peak_rss_mib": 376.41015625,
+        "baseline_rss_mib": 234.4765625,
+        "delta_rss_mib": 141.93359375
+      },
+      "validation": {
+        "accuracy": 0.9137916666666667,
+        "macro_f1": 0.9135977196028429,
+        "macro_precision": 0.9137966219401592,
+        "macro_recall": 0.9137916666666667,
+        "macro_pr_auc_ap": 0.9486932082813745,
+        "macro_roc_auc_ovr": 0.9794992870370371,
+        "precision_World": 0.9363335077620792,
+        "recall_World": 0.8946666666666667,
+        "f1_World": 0.9150259950566777,
+        "ap_World": 0.9545948148705141,
+        "roc_auc_World": 0.9732296296296296,
+        "precision_Sports": 0.9503786048010311,
+        "recall_Sports": 0.9831666666666666,
+        "f1_Sports": 0.9664946342262636,
+        "ap_Sports": 0.9806949616676337,
+        "roc_auc_Sports": 0.9954971759259261,
+        "precision_Business": 0.8830800066811425,
+        "recall_Business": 0.8811666666666667,
+        "f1_Business": 0.8821222991574206,
+        "ap_Business": 0.9259300674178804,
+        "roc_auc_Business": 0.9717291064814816,
+        "precision_SciTech": 0.885394368516384,
+        "recall_SciTech": 0.8961666666666667,
+        "f1_SciTech": 0.8907479499710097,
+        "ap_SciTech": 0.9335529891694696,
+        "roc_auc_SciTech": 0.9775412361111111
+      },
+      "model_sha256": null,
+      "parameters": null,
+      "parity": null,
+      "epochs": 3
+    },
+    {
+      "name": "tune_1",
+      "mode": "full",
+      "kind": "tune",
+      "run_id": "e74ada2f6bf241a89621b1af52a43f75",
+      "alpha": 0.0001,
+      "seeded": true,
+      "volume": 1,
+      "memory": {
+        "seconds": 12.885476500028744,
+        "peak_rss_mib": 373.19140625,
+        "baseline_rss_mib": 234.3203125,
+        "delta_rss_mib": 138.87109375
+      },
+      "validation": {
+        "accuracy": 0.9079583333333333,
+        "macro_f1": 0.9075781318525998,
+        "macro_precision": 0.9077299211241654,
+        "macro_recall": 0.9079583333333333,
+        "macro_pr_auc_ap": 0.9377342329105259,
+        "macro_roc_auc_ovr": 0.9757850995370371,
+        "precision_World": 0.9285342584562012,
+        "recall_World": 0.8921666666666667,
+        "f1_World": 0.9099872503187421,
+        "ap_World": 0.9486556540366318,
+        "roc_auc_World": 0.9678042129629629,
+        "precision_Sports": 0.9379463577209967,
+        "recall_Sports": 0.985,
+        "f1_Sports": 0.9608974880091049,
+        "ap_Sports": 0.9726311717905948,
+        "roc_auc_Sports": 0.9944414814814815,
+        "precision_Business": 0.884366485013624,
+        "recall_Business": 0.8655,
+        "f1_Business": 0.8748315363881402,
+        "ap_Business": 0.9082877404258288,
+        "roc_auc_Business": 0.9661345879629629,
+        "precision_SciTech": 0.8800725833058397,
+        "recall_SciTech": 0.8891666666666667,
+        "f1_SciTech": 0.8845962526944122,
+        "ap_SciTech": 0.9213623653890485,
+        "roc_auc_SciTech": 0.9747601157407407
+      },
+      "model_sha256": null,
+      "parameters": null,
+      "parity": null,
+      "epochs": 3
+    },
+    {
+      "name": "tune_2",
+      "mode": "full",
+      "kind": "tune",
+      "run_id": "573d146fe7c54fb68dd34898879722d2",
+      "alpha": 0.001,
+      "seeded": true,
+      "volume": 1,
+      "memory": {
+        "seconds": 12.899036800023168,
+        "peak_rss_mib": 368.125,
+        "baseline_rss_mib": 232.6875,
+        "delta_rss_mib": 135.4375
+      },
+      "validation": {
+        "accuracy": 0.878,
+        "macro_f1": 0.8769762781564607,
+        "macro_precision": 0.8780099895377446,
+        "macro_recall": 0.878,
+        "macro_pr_auc_ap": 0.9131242801882378,
+        "macro_roc_auc_ovr": 0.9663810856481481,
+        "precision_World": 0.9029294505113538,
+        "recall_World": 0.8681666666666666,
+        "f1_World": 0.8852068994816892,
+        "ap_World": 0.9302615867766326,
+        "roc_auc_World": 0.9585587037037037,
+        "precision_Sports": 0.8776785714285714,
+        "recall_Sports": 0.983,
+        "f1_Sports": 0.9273584905660377,
+        "ap_Sports": 0.9627317188903433,
+        "roc_auc_Sports": 0.9913508425925925,
+        "precision_Business": 0.8676160337552743,
+        "recall_Business": 0.8225,
+        "f1_Business": 0.8444558521560575,
+        "ap_Business": 0.8701174700081072,
+        "roc_auc_Business": 0.9507883472222222,
+        "precision_SciTech": 0.8638159024557788,
+        "recall_SciTech": 0.8383333333333334,
+        "f1_SciTech": 0.8508838704220587,
+        "ap_SciTech": 0.889386345077868,
+        "roc_auc_SciTech": 0.9648264490740739
+      },
+      "model_sha256": null,
+      "parameters": null,
+      "parity": null,
+      "epochs": 3
+    }
+  ],
+  "baseline": {
+    "name": "majority_baseline",
+    "mode": "baseline",
+    "run_id": "a48482c3074e49d1bfaa4a5b6476724d",
+    "metrics": [
+      {
+        "metric": "accuracy",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "macro_f1",
+        "value": 0.1,
+        "ci_low": 0.1,
+        "ci_high": 0.1
+      },
+      {
+        "metric": "macro_precision",
+        "value": 0.0625,
+        "ci_low": 0.0625,
+        "ci_high": 0.0625
+      },
+      {
+        "metric": "macro_recall",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "macro_pr_auc_ap",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "macro_roc_auc_ovr",
+        "value": 0.5,
+        "ci_low": 0.5,
+        "ci_high": 0.5
+      },
+      {
+        "metric": "precision_World",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "recall_World",
+        "value": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      {
+        "metric": "f1_World",
+        "value": 0.4,
+        "ci_low": 0.4,
+        "ci_high": 0.4
+      },
+      {
+        "metric": "ap_World",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "roc_auc_World",
+        "value": 0.5,
+        "ci_low": 0.5,
+        "ci_high": 0.5
+      },
+      {
+        "metric": "precision_Sports",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "recall_Sports",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "f1_Sports",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "ap_Sports",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "roc_auc_Sports",
+        "value": 0.5,
+        "ci_low": 0.5,
+        "ci_high": 0.5
+      },
+      {
+        "metric": "precision_Business",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "recall_Business",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "f1_Business",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "ap_Business",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "roc_auc_Business",
+        "value": 0.5,
+        "ci_low": 0.5,
+        "ci_high": 0.5
+      },
+      {
+        "metric": "precision_SciTech",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "recall_SciTech",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "f1_SciTech",
+        "value": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "metric": "ap_SciTech",
+        "value": 0.25,
+        "ci_low": 0.25,
+        "ci_high": 0.25
+      },
+      {
+        "metric": "roc_auc_SciTech",
+        "value": 0.5,
+        "ci_low": 0.5,
+        "ci_high": 0.5
+      }
+    ]
+  }
+}

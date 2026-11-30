@@ -1,0 +1,91 @@
+LOCAL SOFTWARE VERIFICATION — SYNTHETIC FIXTURE ONLY. NOT AG NEWS RESULTS.
+MLflow not installed in sandbox; explicit --smoke mode did not log MLflow runs.
+CUDA unavailable. Official AG News raw files are absent.
+
+PYTEST:
+............                                                             [100%]
+12 passed in 3.52s
+
+LAB2 END-TO-END SMOKE:
+tune_0: val macro-F1=1.0000; 0.03s; run=SMOKE_NOT_LOGGED
+tune_1: val macro-F1=1.0000; 0.03s; run=SMOKE_NOT_LOGGED
+full: val macro-F1=1.0000; 0.03s; run=SMOKE_NOT_LOGGED
+chunks: val macro-F1=1.0000; 0.04s; run=SMOKE_NOT_LOGGED
+repeat_chunks: val macro-F1=1.0000; 0.04s; run=SMOKE_NOT_LOGGED
+memory_1x: val macro-F1=1.0000; 0.02s; run=SMOKE_NOT_LOGGED
+memory_2x: val macro-F1=1.0000; 0.04s; run=SMOKE_NOT_LOGGED
+Generated: .cache/labs23_smoke/lab2/reports
+SMOKE ONLY: fixture; not AG News; no official MLflow results.
+
+Reproducibility (fixture):
+{
+  "full_vs_chunks": {
+    "max_abs_score_diff": 0.0,
+    "prediction_disagreement": 0.0,
+    "max_metric_diff": 0.0,
+    "status": "PASS"
+  },
+  "repeat_chunks": {
+    "max_abs_score_diff": 0.0,
+    "prediction_disagreement": 0.0,
+    "max_metric_diff": 0.0,
+    "status": "PASS",
+    "run_id": "SMOKE_NOT_LOGGED"
+  },
+  "memory_scaling": {
+    "delta_growth_mib": 0.0703125,
+    "tolerance_mib": 64.0,
+    "status": "PASS"
+  }
+}
+
+LAB3 END-TO-END SMOKE:
+full: val macro-F1=0.7037; 0.61s; run=SMOKE_NOT_LOGGED
+chunks: val macro-F1=0.7037; 0.71s; run=SMOKE_NOT_LOGGED
+repeat_chunks: val macro-F1=0.7037; 0.64s; run=SMOKE_NOT_LOGGED
+unseeded_1: val macro-F1=0.1494; 0.56s; run=SMOKE_NOT_LOGGED
+unseeded_2: val macro-F1=0.2594; 0.64s; run=SMOKE_NOT_LOGGED
+memory_1x: val macro-F1=0.1917; 0.69s; run=SMOKE_NOT_LOGGED
+memory_2x: val macro-F1=0.5621; 0.62s; run=SMOKE_NOT_LOGGED
+Generated: .cache/labs23_smoke/lab3/reports
+SMOKE ONLY: fixture; not AG News; no official MLflow results.
+
+Reproducibility (fixture):
+{
+  "full_vs_chunks": {
+    "max_abs_score_diff": 0.0,
+    "prediction_disagreement": 0.0,
+    "max_metric_diff": 0.0,
+    "status": "PASS"
+  },
+  "repeat_chunks": {
+    "max_abs_score_diff": 0.0,
+    "prediction_disagreement": 0.0,
+    "max_metric_diff": 0.0,
+    "status": "PASS",
+    "run_id": "SMOKE_NOT_LOGGED"
+  },
+  "memory_scaling": {
+    "delta_growth_mib": -0.01171875,
+    "tolerance_mib": 64.0,
+    "status": "PASS"
+  }
+}
+
+Seed negative (fixture):
+{
+  "max_abs_score_diff": 1.201738953590393,
+  "prediction_disagreement": 0.6785714285714286,
+  "val_macro_f1_delta": 0.10996323529411767,
+  "run_ids": [
+    "SMOKE_NOT_LOGGED",
+    "SMOKE_NOT_LOGGED"
+  ],
+  "status": "PASS"
+}
+
+Device parity:
+mode,run_id,device,status,max_abs_diff,tolerance
+full,SMOKE_NOT_LOGGED,CUDA,NOT_AVAILABLE,,1e-05
+chunks,SMOKE_NOT_LOGGED,CUDA,NOT_AVAILABLE,,1e-05
+

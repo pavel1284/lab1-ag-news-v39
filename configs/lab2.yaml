@@ -1,0 +1,13 @@
+variant: 39
+seed: 39
+data_dir: data/raw
+manifest: reports/LAB1/hash_manifest.json
+chunk_size: 1024
+validation_fraction: 0.2
+bootstrap_samples: 200
+metric_tolerance: 0.005
+memory_tolerance_mib: 32
+features: 32768
+alpha_candidates: [0.00001, 0.0001, 0.001]
+epochs: 3
+pipeline: [hashing, tfidf, linear_svm]

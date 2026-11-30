@@ -1,0 +1,29 @@
+name: LAB2 and LAB3 checks
+on:
+  push:
+  pull_request:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU PyTorch
+        run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Install dependencies
+        run: python -m pip install -r requirements-labs23.txt
+      - name: Check both pipelines on fixture
+        run: |
+          python -m pytest -q lab23/tests
+          python -m lab23.run --lab 2 --smoke
+          python -m lab23.run --lab 3 --smoke
+      - name: Upload smoke evidence (not AG News metrics)
+        uses: actions/upload-artifact@v4
+        with:
+          name: labs23-smoke-evidence
+          path: |
+            .cache/labs23_smoke/lab2/reports/
+            .cache/labs23_smoke/lab3/reports/
+          include-hidden-files: true

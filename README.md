@@ -80,3 +80,10 @@ git branch develop
 
 В подготовке кода и отчёта использовался ChatGPT (GPT-6). Сведения для
 `defense_checklist.md` включены в проект.
+
+## ЛР2 и ЛР3
+
+Продолжение варианта №39: ML (TF-IDF + линейный SVM) и DL (Embedding + Conv1D).
+Инструкция запуска и сдачи: [README_LABS23.md](README_LABS23.md).
+После выполнения: [ЛР2](reports/LAB2/lab2_report.md), [ЛР3](reports/LAB3/lab3_report.md).
+Числа формируются только по реальному AG News; smoke-тесты не являются метриками датасета.

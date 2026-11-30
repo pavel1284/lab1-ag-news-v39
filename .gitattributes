@@ -8,3 +8,5 @@
 *.png binary
 *.jpg binary
 *.parquet binary
+
+reports/LAB2/** -text !eol

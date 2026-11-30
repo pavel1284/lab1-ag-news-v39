@@ -1,0 +1,21 @@
+variant: 39
+seed: 39
+data_dir: data/raw
+manifest: reports/LAB1/hash_manifest.json
+chunk_size: 256
+validation_fraction: 0.2
+bootstrap_samples: 200
+metric_tolerance: 0.005
+memory_tolerance_mib: 32
+vocab_size: 12000
+max_length: 64
+embedding_dim: 32
+channels: 32
+kernel_size: 3
+epochs: 6
+patience: 2
+min_delta: 0.0001
+learning_rate: 0.002
+threads: 4
+architecture: embedding_conv1d
+loading_modes: [full, chunks]

@@ -6,7 +6,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from lab1_ag_news_v39.lab23.common import sha256  # noqa: E402
+from lab23.common import sha256  # noqa: E402
 
 
 def main():

@@ -189,7 +189,7 @@ def orchestrate(args):
     split = prepare(cfg, work, args.smoke)
     if args.lab == 3 and not args.smoke:
         ml_split = json.loads(Path('reports/LAB2/split_manifest.json').read_text(encoding='utf-8'))
-        if split != ml_split:
+        if json.loads(json.dumps(split)) != ml_split:
             raise ValueError('LAB2 and LAB3 must use identical train/val/test data and split settings')
     dump_json(out / 'split_manifest.json', split)
     negative_configs(cfg, args.lab, out)

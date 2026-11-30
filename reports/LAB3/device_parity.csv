@@ -1,0 +1,3 @@
+mode,run_id,device,status,max_abs_diff,tolerance,model_run_id,prediction_disagreement,test_rows
+full,d3952d01663445f88ce8ca2e19867e20,NVIDIA GeForce RTX 3050 Laptop GPU,PASS,4.76837158203125e-06,1e-05,d6d1fe3489624db09f0e6f9b75145ac4,0.0,7600
+chunks,dec738852ee54ac5b83ff9af18df342e,NVIDIA GeForce RTX 3050 Laptop GPU,PASS,4.76837158203125e-06,1e-05,a70944989f5d43a89f318ef0d89cc257,0.0,7600

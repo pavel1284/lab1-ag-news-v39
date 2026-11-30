@@ -1,0 +1,10 @@
+{
+  "max_abs_score_diff": 9.638143539428711,
+  "prediction_disagreement": 0.093875,
+  "val_macro_f1_delta": 0.0017012857853623276,
+  "run_ids": [
+    "b06738a25c9e49b893ccae1aa6aa1f03",
+    "ced1c0e4b54b4c42a57f59c337e0caaa"
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30T14:25:34.505634+00:00",
+  "author": "Кузьмин Павел",
+  "code_commit": "770be81f83a43931b27d930cfd7492d422e7a774",
+  "code_sha256": {
+    "lab23\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab23\\common.py": "71ef82d9586e9d682a22b9b6c68d9fefbefd6ac1c95c7ca395addf7f4abe9295",
+    "lab23\\demo.py": "bb631280b2d907d5a7d4706dce1aec2ea8ea28792a145448e6deda5d50d086dd",
+    "lab23\\dl.py": "796b103e70e4f73be82bbfca5f1c6d8fe490a0810bbc0bfaaa3a58ea926f0688",
+    "lab23\\ml.py": "cf6e13b48179d1ea2e9e949ba8bf345d9b243244f8ca4b6a792ab11c2ecc1539",
+    "lab23\\report.py": "52885a05de98e0dcdbe23f253533e11063f91cc66814ce9445fed542a56e240a",
+    "lab23\\run.py": "0ffdc9879a9cc4f2b0e2a438f8fbf2668b07238084a06379a4c04cd2cdd099fc"
+  },
+  "config_sha256": "1f2099b3d67ff5f57d35c5146cbac3e04adf6a54f0e9184cf1334d4ff8109583",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "smoke": false,
+  "numpy": "2.5.5",
+  "scikit-learn": "1.9.1",
+  "pydantic": "2.14.4",
+  "psutil": "7.2.2",
+  "torch": "2.15.0+cpu",
+  "mlflow": "3.18.0"
+}

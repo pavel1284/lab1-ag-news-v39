@@ -1,0 +1,40 @@
+[
+  {
+    "mode": "full",
+    "run_id": "d3952d01663445f88ce8ca2e19867e20",
+    "model_run_id": "d6d1fe3489624db09f0e6f9b75145ac4",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "status": "PASS",
+    "max_abs_diff": 4.76837158203125e-06,
+    "tolerance": 1e-05,
+    "prediction_disagreement": 0.0,
+    "test_rows": 7600,
+    "dtype": "float32",
+    "torch_version": "2.14.0+cu126",
+    "cuda_version": "12.6",
+    "model_sha256": "2075f869209fc553ab33e1778d3ccd49cb3115b12ca2b9b9f132446ebe52f9d1",
+    "test_sha256": "7f524a9977e1849efd8ba1c671a1d6dfa6c841026b62a4fb86b3a85d7ea41240",
+    "date": "2026-11-30T14:59:14.328310+00:00",
+    "code_commit": "4343dbdcde5c517d5e3d9dfdee0c772b61e8b294",
+    "script_sha256": "fe41157a98b509cee6fdf84e909366c590078ed386263492816c0af62ebc6470"
+  },
+  {
+    "mode": "chunks",
+    "run_id": "dec738852ee54ac5b83ff9af18df342e",
+    "model_run_id": "a70944989f5d43a89f318ef0d89cc257",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "status": "PASS",
+    "max_abs_diff": 4.76837158203125e-06,
+    "tolerance": 1e-05,
+    "prediction_disagreement": 0.0,
+    "test_rows": 7600,
+    "dtype": "float32",
+    "torch_version": "2.14.0+cu126",
+    "cuda_version": "12.6",
+    "model_sha256": "2075f869209fc553ab33e1778d3ccd49cb3115b12ca2b9b9f132446ebe52f9d1",
+    "test_sha256": "7f524a9977e1849efd8ba1c671a1d6dfa6c841026b62a4fb86b3a85d7ea41240",
+    "date": "2026-11-30T14:59:17.342455+00:00",
+    "code_commit": "4343dbdcde5c517d5e3d9dfdee0c772b61e8b294",
+    "script_sha256": "fe41157a98b509cee6fdf84e909366c590078ed386263492816c0af62ebc6470"
+  }
+]

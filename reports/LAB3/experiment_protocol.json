@@ -1,0 +1,8 @@
+{
+  "test_not_for_tuning": true,
+  "mode_comparison": "same_batches",
+  "metric_tolerance": 0.005,
+  "seed": 39,
+  "declared_at": "2026-11-30T14:25:34.711006+00:00",
+  "bootstrap_samples": 200
+}

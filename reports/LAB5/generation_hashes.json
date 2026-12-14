@@ -1,0 +1,14 @@
+{
+  "similar": {
+    "sha256": "51fdbfded2c5ef1da6f705dfa17c0a6aa6bee5da6fb67c1d5dc8544224c58344",
+    "repeat_sha256": "51fdbfded2c5ef1da6f705dfa17c0a6aa6bee5da6fb67c1d5dc8544224c58344",
+    "rows": 12000,
+    "status": "PASS"
+  },
+  "random": {
+    "sha256": "cfc65affc54957cee6d167a3618be3043fca9620cc109877038415be7350e8c3",
+    "repeat_sha256": "cfc65affc54957cee6d167a3618be3043fca9620cc109877038415be7350e8c3",
+    "rows": 12000,
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,11 @@
+............                                                             [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.7-final-0 _______________
+
+Name                Stmts   Miss  Cover   Missing
+-------------------------------------------------
+lab5\generator.py     122      2    98%   62, 93
+-------------------------------------------------
+TOTAL                 122      2    98%
+Required test coverage of 80% reached. Total coverage: 98.36%
+12 passed in 4.09s

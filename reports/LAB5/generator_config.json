@@ -1,0 +1,18 @@
+{
+  "variant": 39,
+  "mode": "similar",
+  "seed": 39,
+  "volume": 12000,
+  "length_scale": 1.0,
+  "vocabulary_shift": 0.0,
+  "label_flip": 0.0,
+  "class_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "token_replace": 0.04,
+  "max_vocab": 1500,
+  "source": ".cache\\labs23\\lab2\\work\\train.csv"
+}

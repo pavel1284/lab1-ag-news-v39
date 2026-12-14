@@ -1,0 +1,30 @@
+{
+  "generation_hashes.json": {
+    "sha256": "4b38ded7028658a19e5893a0393b3ab85008e69ac2b2ce21dc2273a61ab0b178",
+    "bytes": 464
+  },
+  "generator_config.json": {
+    "sha256": "62cff1035e0b64e0b969302c0a253f20e2cf4b65a1086f72027f091ac055afcc",
+    "bytes": 309
+  },
+  "generator_tests.log": {
+    "sha256": "3a1bf3f063a8ce81172c30e5b74a024672cedfe219ea963b2ead8f37dbd4886c",
+    "bytes": 561
+  },
+  "lab5_report.md": {
+    "sha256": "f00d20fa1c2dedea8bd89f41ef5410d421d70a25c6fa7014e25fd98a224362f2",
+    "bytes": 4697
+  },
+  "README.md": {
+    "sha256": "49b74ad097783134a1886404bc07b62e8b36f4d187bcc824d3d46a80bf729461",
+    "bytes": 164
+  },
+  "synthetic_metrics.csv": {
+    "sha256": "f47a3b3f73d760ecf53d7f01b1adaa4a43ab4751b4b6e9fd1004baa2b0b9eed8",
+    "bytes": 1764
+  },
+  "verdict.json": {
+    "sha256": "4e1cfc9321e922ae5ce8d52c082d47eb2d90f0ef31d6fd88de708823bbe01c41",
+    "bytes": 92
+  }
+}

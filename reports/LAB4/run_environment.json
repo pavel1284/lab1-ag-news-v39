@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14T06:17:51.592632+00:00",
+  "author": "Кузьмин Павел",
+  "code_commit": "964337079def3719feee435ac1e619588a508c6d",
+  "smoke": false,
+  "config_sha256": "d014680552e612bf06f2ce9709fc7d7f5005d08a047061ae525c785ad17a6b2d",
+  "model_sha256": "40931bb0f8fb62df293d098f4c1175c627443fb4019df783cce7911c6d5fce9b",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "code_sha256": {
+    "lab4\\__init__.py": "1088317d30fd46c17a0c61e62552d26949738bc97bd2e4bc01b15c36b95fdd29",
+    "lab4\\demo.py": "8d821f45acd4be4fa0b41dfa0085450a465febb07f0276a7dedc87cbe0ae7b45",
+    "lab4\\run.py": "c986d5bb309b565349d7454b91abf809087630fff359b2d738bc9a8cf49e91c2",
+    "lab4\\validator.py": "09ac460df8613a9d06172e30d5f99fff498bdfc581d0a9f41e27b6cc24fb6602",
+    "lab23\\common.py": "71ef82d9586e9d682a22b9b6c68d9fefbefd6ac1c95c7ca395addf7f4abe9295"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "pydantic": "2.14.4",
+    "psutil": "7.2.2"
+  }
+}

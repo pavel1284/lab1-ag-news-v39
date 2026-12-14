@@ -1,0 +1,6 @@
+{
+  "quality_thresholds": "PASS",
+  "negative_controls": "PASS",
+  "reproducibility": "PASS",
+  "memory_scaling": "PASS"
+}

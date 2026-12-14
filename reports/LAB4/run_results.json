@@ -1,0 +1,152 @@
+{
+  "final": [
+    {
+      "mode": "full",
+      "name": "full",
+      "run_id": "23cd30e12a0b4f6aa93a6d4e720d8300",
+      "memory": {
+        "seconds": 23.188225199992303,
+        "peak_rss_mib": 307.3359375,
+        "baseline_rss_mib": 238.28515625,
+        "delta_rss_mib": 69.05078125
+      },
+      "train_rows": 96000,
+      "volume": 1,
+      "reload_status": "PASS",
+      "params_sha256": "0cdf0c3e077623a2d2221334a6d7634b3cccc56e7880462eb311325db23c65b5",
+      "thresholds": {
+        "distance_limit": 4.146253013134973,
+        "margin_limit": 0.16710091444333175,
+        "margin_scale": 1.7540596901563765
+      },
+      "quality": {
+        "rejection_precision": 0.7751937984496124,
+        "rejection_recall": 1.0,
+        "false_rejection_rate": 0.038157894736842106,
+        "roc_auc": 1.0,
+        "id_rows": 7600,
+        "ood_rows": 1000,
+        "false_rejections": 290,
+        "missed_ood": 0
+      },
+      "negative_summary": [
+        {
+          "kind": "numeric_noise",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        },
+        {
+          "kind": "repeated_text",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        },
+        {
+          "kind": "too_short",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        },
+        {
+          "kind": "unknown_vocabulary",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        }
+      ]
+    },
+    {
+      "mode": "chunks",
+      "name": "chunks",
+      "run_id": "6d17ffd80d744aa0b372c408b938f29e",
+      "memory": {
+        "seconds": 23.133208899991587,
+        "peak_rss_mib": 242.5,
+        "baseline_rss_mib": 236.75,
+        "delta_rss_mib": 5.75
+      },
+      "train_rows": 96000,
+      "volume": 1,
+      "reload_status": "PASS",
+      "params_sha256": "0cdf0c3e077623a2d2221334a6d7634b3cccc56e7880462eb311325db23c65b5",
+      "thresholds": {
+        "distance_limit": 4.146253013134973,
+        "margin_limit": 0.16710091444333175,
+        "margin_scale": 1.7540596901563765
+      },
+      "quality": {
+        "rejection_precision": 0.7751937984496124,
+        "rejection_recall": 1.0,
+        "false_rejection_rate": 0.038157894736842106,
+        "roc_auc": 1.0,
+        "id_rows": 7600,
+        "ood_rows": 1000,
+        "false_rejections": 290,
+        "missed_ood": 0
+      },
+      "negative_summary": [
+        {
+          "kind": "numeric_noise",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        },
+        {
+          "kind": "repeated_text",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        },
+        {
+          "kind": "too_short",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        },
+        {
+          "kind": "unknown_vocabulary",
+          "total": 250,
+          "rejected": 250,
+          "accepted": 0,
+          "recall": 1.0
+        }
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "mode": "chunks",
+      "name": "memory_1x",
+      "run_id": "966c014a748a49d1af0b12a769408e90",
+      "memory": {
+        "seconds": 19.388781199988443,
+        "peak_rss_mib": 241.7421875,
+        "baseline_rss_mib": 237.2421875,
+        "delta_rss_mib": 4.5
+      },
+      "train_rows": 96000,
+      "volume": 1
+    },
+    {
+      "mode": "chunks",
+      "name": "memory_2x",
+      "run_id": "203f9e98cda74bf2be88cec3b7d6f5e0",
+      "memory": {
+        "seconds": 35.9258629999822,
+        "peak_rss_mib": 240.9609375,
+        "baseline_rss_mib": 236.44921875,
+        "delta_rss_mib": 4.51171875
+      },
+      "train_rows": 192000,
+      "volume": 2
+    }
+  ]
+}

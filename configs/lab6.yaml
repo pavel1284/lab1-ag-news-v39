@@ -1,0 +1,14 @@
+host: 127.0.0.1
+port: 8766
+monitor_port: 8767
+seed: 39
+requests_per_endpoint: 100
+workers: 2
+max_batch: 64
+max_text_length: 100000
+allow_faults: false
+runtime: .cache/lab6/runtime
+ml_path: reports/LAB2/ml_model.joblib
+dl_path: reports/LAB3/dl_model.pt
+validator_path: reports/LAB4/validator_params.npz
+min_success: 0.999

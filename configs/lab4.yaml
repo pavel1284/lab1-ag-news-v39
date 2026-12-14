@@ -1,0 +1,17 @@
+variant: 39
+seed: 39
+data_dir: data/raw
+manifest: reports/LAB1/hash_manifest.json
+model_path: reports/LAB2/ml_model.joblib
+chunk_size: 1024
+validation_fraction: 0.2
+feature_bins: 16
+rare_idf: 9.0
+std_floor: 0.02
+distance_tail: 0.02
+margin_tail: 0.02
+max_false_rejection: 0.05
+min_ood_recall: 0.90
+negative_per_kind: 250
+stats_tolerance: 1.0e-8
+memory_tolerance_mib: 32.0

@@ -1,0 +1,21 @@
+name: LAB4 checks
+on:
+  push:
+  pull_request:
+
+jobs:
+  validator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt scikit-learn joblib psutil
+      - name: Verify code and tests
+        run: |
+          python scripts/check_precommit.py --all
+          python -m pytest -q lab4/tests
+      - name: Offline end-to-end software check
+        run: python -m lab4.run --smoke

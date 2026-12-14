@@ -12,3 +12,5 @@
 reports/LAB2/** -text !eol
 
 reports/LAB3/** -text !eol
+
+reports/LAB4/** -text !eol

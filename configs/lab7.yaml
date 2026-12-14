@@ -1,0 +1,12 @@
+seed: 39
+window: 512
+step: 512
+threshold: 0.30
+max_detection_windows: 2
+max_false_alerts: 1
+workers: 4
+repeats: 3
+benchmark_requests: 20
+batch_size: 32
+service_config: configs/lab6.yaml
+generator_config: configs/lab5.yaml

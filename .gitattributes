@@ -18,3 +18,5 @@ reports/LAB4/** -text !eol
 reports/LAB5/** -text !eol
 
 reports/LAB6/** -text !eol
+
+reports/LAB7/** -text !eol

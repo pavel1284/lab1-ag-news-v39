@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "worker_failure_observed": true,
+  "batch_code": 200,
+  "health_codes": [
+    200,
+    200,
+    200
+  ],
+  "health_after": 200,
+  "events": [
+    {
+      "time": "2026-12-14T07:21:55.541306+00:00",
+      "event": "worker_failed",
+      "detail": "TerminatedWorkerError('A worker process managed by the executor was unexpectedly terminated. This could be caused by a segmentation fault while calling the function or by an excessive memory usage causing the Operating System to kill the worker.\\n\\nDetailed tracebacks of the workers should have been printed to stderr in the executor process if faulthandler was not disabled.')"
+    }
+  ]
+}

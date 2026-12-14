@@ -1,0 +1,54 @@
+{
+  "drift_drills.csv": {
+    "sha256": "9fdab1013e50e99aef26b52fc6e9caa055d0cab058485fbe4f59e129010dbd21",
+    "bytes": 274
+  },
+  "drift_metrics.csv": {
+    "sha256": "3280c2c0af608f7f819bd82f8bfdee4f665229fe0fe67675ca801b283e8d9116",
+    "bytes": 3551
+  },
+  "evidently_class_prior.html": {
+    "sha256": "9c4c92b6343c364d0373d39f9a5fd4f90afc1fda17396c38c4f230569d5bcf91",
+    "bytes": 3879327
+  },
+  "evidently_clean.html": {
+    "sha256": "3526449d80e1aa407e7e673c283f558476a380bb5a4291fe1f819ab84d964c50",
+    "bytes": 3877727
+  },
+  "evidently_length.html": {
+    "sha256": "2c5eb4708346bad233686248a0f7c15dc8f2275934ee26a17baf681d06d2e528",
+    "bytes": 3878032
+  },
+  "evidently_vocabulary.html": {
+    "sha256": "fc51e7d9a34f5055c44a985ee49efbe7195d5d949d6d01bc1c07929f26d08c6e",
+    "bytes": 3880814
+  },
+  "evidently_windows.zip": {
+    "sha256": "55055a420270076b6ddaca2be404de049ededdabc25c793c161f9b560a02cd3f",
+    "bytes": 11292
+  },
+  "lab7_report.md": {
+    "sha256": "df0c546634c9df9995fabf3e2580d53c2776e1842adf9b6fefe9b228da746159",
+    "bytes": 4349
+  },
+  "parallel_benchmark.csv": {
+    "sha256": "dd605106446f02ceb4f3aeab55d549abc12c72c673f0080d613975446fc14ae2",
+    "bytes": 1308
+  },
+  "README.md": {
+    "sha256": "50faf1bd672dadb4d52898f1a9f075eb6315c4ae83b4f7439e06f2d7642fb7e7",
+    "bytes": 164
+  },
+  "reference_features.csv": {
+    "sha256": "f254b08e2dee22a0319f12bcc44dc4fdb3df5ed104b34b6a73d33124df9f43d1",
+    "bytes": 153177
+  },
+  "verdict.json": {
+    "sha256": "ea8d60d8b04d4701b6a1d1a09ef9093fe90ef8e69142e58ead73ceee55edd4ab",
+    "bytes": 71
+  },
+  "worker_fault.json": {
+    "sha256": "afd494ab9fe85d12ab4eeaf6127471e8ffe37de2c1e494f6b38c935e671e3072",
+    "bytes": 665
+  }
+}

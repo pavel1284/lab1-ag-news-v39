@@ -1,0 +1,42 @@
+{
+  "baseline_latency.csv": {
+    "sha256": "9f32436ec94eba7ca2b4fc6263ac0282ee83ccffe6bb4d79f58fbf17d4190bb8",
+    "bytes": 273
+  },
+  "contract_cases.csv": {
+    "sha256": "429635ffea6f0fe906a47bb9d066d8495c098441febbc0442a07b694cc8faf92",
+    "bytes": 552
+  },
+  "lab6_report.md": {
+    "sha256": "64245efc5711f6e91f6b83c111385a37e9f879fe5e78d21afaf64c7d7c30d0a9",
+    "bytes": 3868
+  },
+  "monitor.jsonl": {
+    "sha256": "090b22974988f163198bf918fa65699c9460740878d4dad3ab8e091d96e5a9c8",
+    "bytes": 864
+  },
+  "monitor.png": {
+    "sha256": "cf63836f7066fee241f4a9786fa68daf0d2e3dc6d4e17e14ba9f6c802e845cf9",
+    "bytes": 14086
+  },
+  "README.md": {
+    "sha256": "9725e6460978f6094133ac8d6dde21f23157adcbd16899496432bfe264240cd0",
+    "bytes": 164
+  },
+  "registry.json": {
+    "sha256": "3f0ea3232257c7b77be9ac1a16e5c4a384255f4076bccad35802066d6f693974",
+    "bytes": 38129
+  },
+  "service_load.csv": {
+    "sha256": "49d2dfc71976607184632da3aa7ae59bb6a84d39f470caf890ed895866ebeab8",
+    "bytes": 741
+  },
+  "service_tests.log": {
+    "sha256": "26ed520c2a49802ee4dc67eccc4677392201f1fab8551b31bf7f20e12cb9fa12",
+    "bytes": 1482
+  },
+  "verdict.json": {
+    "sha256": "f825362bdd255a3a9d0e945abe6df3fbfc021983029126d7557d7c8dda0d8ec4",
+    "bytes": 64
+  }
+}

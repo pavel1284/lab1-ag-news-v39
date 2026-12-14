@@ -1,0 +1,9 @@
+case,expected,actual,status,run_id
+valid,200,200,PASS,08fd39b264c7419eb8ff1294ce84790a
+missing,422,422,PASS,08fd39b264c7419eb8ff1294ce84790a
+wrong_type,422,422,PASS,08fd39b264c7419eb8ff1294ce84790a
+blank,422,422,PASS,08fd39b264c7419eb8ff1294ce84790a
+too_long,422,422,PASS,08fd39b264c7419eb8ff1294ce84790a
+corrupt_sha,409 + unchanged,"409, ml-v1 -> ml-v1",PASS,08fd39b264c7419eb8ff1294ce84790a
+rollback_version,ml-v1,ml-v1,PASS,08fd39b264c7419eb8ff1294ce84790a
+both_versions_under_load,"ml-v1, dl-v2","dl-v2,ml-v1",PASS,08fd39b264c7419eb8ff1294ce84790a

@@ -1,0 +1,1533 @@
+{
+  "active": "ml-v1",
+  "previous": "dl-v2",
+  "versions": {
+    "ml-v1": {
+      "version": "ml-v1",
+      "kind": "ml",
+      "path": "reports\\LAB2\\ml_model.joblib",
+      "sha256": "40931bb0f8fb62df293d098f4c1175c627443fb4019df783cce7911c6d5fce9b",
+      "metrics": {
+        "accuracy": 0.9135526315789474,
+        "macro_f1": 0.9133623430630874,
+        "macro_precision": 0.9135399766676141,
+        "macro_recall": 0.9135526315789474,
+        "macro_pr_auc_ap": 0.9449156980785408,
+        "macro_roc_auc_ovr": 0.9781514773776547,
+        "precision_World": 0.9373626373626374,
+        "recall_World": 0.8978947368421053,
+        "f1_World": 0.9172043010752688,
+        "ap_World": 0.9559270194814712,
+        "roc_auc_World": 0.9738991689750693,
+        "precision_Sports": 0.9496439471007121,
+        "recall_Sports": 0.9826315789473684,
+        "f1_Sports": 0.9658561821003622,
+        "ap_Sports": 0.9777499181356195,
+        "roc_auc_Sports": 0.9949461680517082,
+        "precision_Business": 0.8821975699947174,
+        "recall_Business": 0.8789473684210526,
+        "f1_Business": 0.8805694700764566,
+        "ap_Business": 0.9178244922478864,
+        "roc_auc_Business": 0.9675672206832874,
+        "precision_SciTech": 0.8849557522123894,
+        "recall_SciTech": 0.8947368421052632,
+        "f1_SciTech": 0.8898194190002617,
+        "ap_SciTech": 0.9281613624491859,
+        "roc_auc_SciTech": 0.9761933518005539
+      },
+      "status": "active"
+    },
+    "dl-v2": {
+      "version": "dl-v2",
+      "kind": "dl",
+      "path": "reports\\LAB3\\dl_model.pt",
+      "sha256": "2075f869209fc553ab33e1778d3ccd49cb3115b12ca2b9b9f132446ebe52f9d1",
+      "metrics": {
+        "accuracy": 0.8934210526315789,
+        "macro_f1": 0.8932858623857278,
+        "macro_precision": 0.8931769183337915,
+        "macro_recall": 0.8934210526315789,
+        "macro_pr_auc_ap": 0.9137443992367155,
+        "macro_roc_auc_ovr": 0.9662858610341644,
+        "precision_World": 0.8938518129269575,
+        "recall_World": 0.8952631578947369,
+        "f1_World": 0.8945569287404681,
+        "ap_World": 0.9243548915079719,
+        "roc_auc_World": 0.9598731763619575,
+        "precision_Sports": 0.9474232170744404,
+        "recall_Sports": 0.9578947368421052,
+        "f1_Sports": 0.9526302015179272,
+        "ap_Sports": 0.9729815226644352,
+        "roc_auc_Sports": 0.9930216066481994,
+        "precision_Business": 0.8617756512493354,
+        "recall_Business": 0.8531578947368421,
+        "f1_Business": 0.8574451203385348,
+        "ap_Business": 0.854751181988703,
+        "roc_auc_Business": 0.9463294552169897,
+        "precision_SciTech": 0.8696569920844327,
+        "recall_SciTech": 0.8673684210526316,
+        "f1_SciTech": 0.8685111989459815,
+        "ap_SciTech": 0.9028900007857517,
+        "roc_auc_SciTech": 0.9659192059095107
+      },
+      "status": "retired"
+    },
+    "corrupted": {
+      "version": "corrupted",
+      "kind": "ml",
+      "path": ".cache\\lab6\\runtime\\corrupted_model.joblib",
+      "sha256": "40931bb0f8fb62df293d098f4c1175c627443fb4019df783cce7911c6d5fce9b",
+      "metrics": {
+        "accuracy": 0.9135526315789474,
+        "macro_f1": 0.9133623430630874,
+        "macro_precision": 0.9135399766676141,
+        "macro_recall": 0.9135526315789474,
+        "macro_pr_auc_ap": 0.9449156980785408,
+        "macro_roc_auc_ovr": 0.9781514773776547,
+        "precision_World": 0.9373626373626374,
+        "recall_World": 0.8978947368421053,
+        "f1_World": 0.9172043010752688,
+        "ap_World": 0.9559270194814712,
+        "roc_auc_World": 0.9738991689750693,
+        "precision_Sports": 0.9496439471007121,
+        "recall_Sports": 0.9826315789473684,
+        "f1_Sports": 0.9658561821003622,
+        "ap_Sports": 0.9777499181356195,
+        "roc_auc_Sports": 0.9949461680517082,
+        "precision_Business": 0.8821975699947174,
+        "recall_Business": 0.8789473684210526,
+        "f1_Business": 0.8805694700764566,
+        "ap_Business": 0.9178244922478864,
+        "roc_auc_Business": 0.9675672206832874,
+        "precision_SciTech": 0.8849557522123894,
+        "recall_SciTech": 0.8947368421052632,
+        "f1_SciTech": 0.8898194190002617,
+        "ap_SciTech": 0.9281613624491859,
+        "roc_auc_SciTech": 0.9761933518005539
+      },
+      "status": "preparing"
+    }
+  },
+  "history": [
+    {
+      "time": "2026-12-14T06:55:40.841148+00:00",
+      "action": "initial",
+      "to": "ml-v1",
+      "reason": "verified checkpoints"
+    },
+    {
+      "time": "2026-12-14T06:55:53.171590+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:53.833750+00:00",
+      "action": "promote",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.530733+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.542687+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.553389+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.561144+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.577239+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.587372+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.600480+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.608078+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.623085+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.631392+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.642691+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.650520+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.663354+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.671364+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.684211+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.693858+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.707310+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.716167+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.731072+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.740449+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.752360+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.760479+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.771953+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.781585+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.795093+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.805057+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.818254+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.826992+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.842729+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.850568+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.864234+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.872956+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.885707+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.896398+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.908884+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.916866+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.931832+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.939714+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.952824+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.961428+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.976126+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.984069+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:54.997071+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.005197+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.017736+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.027847+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.040641+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.049632+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.064705+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.072901+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.087307+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.096121+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.111290+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.119332+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.131976+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.139981+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.155300+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.163250+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.176332+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.184757+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.199698+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.207490+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.220606+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.229641+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.243037+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.252840+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.264702+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.273078+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.286812+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.296224+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.314315+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.325311+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.338143+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.348697+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.362182+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.370909+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.386679+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.395223+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.411067+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.419580+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.437096+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.446973+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.460607+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.468718+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.481197+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.491082+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.502594+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.510267+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.523087+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.531345+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.546691+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.554859+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.567960+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.575599+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.588286+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.598114+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.611035+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.619849+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.634158+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.645761+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.659606+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.671904+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.687184+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.696915+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.710861+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.722586+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.736718+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.745847+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.761775+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.771277+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.785948+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.795356+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.809297+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.819523+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.833152+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.841973+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.855953+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.866869+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.881262+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.890393+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.906494+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.915303+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.929956+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.939368+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.953849+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.965118+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.979920+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:55.989081+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.003222+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.013874+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.027737+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.040404+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.053576+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.062577+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.079899+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.089067+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.103549+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.114926+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.129883+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.140817+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.154008+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.162579+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.175721+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.187454+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.201885+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.211323+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.227162+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.235984+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.250096+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.258981+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.271717+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.281644+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.294596+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.306245+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.319852+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.328474+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.343586+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.351713+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.364642+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.374003+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.386777+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.397868+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.409896+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.418461+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.430258+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.439221+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.456325+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.466558+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.482483+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.492039+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.506210+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.515464+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.529161+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.539291+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.554212+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.563499+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.576548+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.586319+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.609307+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.618117+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.631174+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.641600+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.655067+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.664066+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.676768+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.686868+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.698501+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.706784+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.718143+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.726139+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.741464+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.751031+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.765179+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.776258+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.788712+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.799485+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.812412+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.822146+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.837090+00:00",
+      "action": "promote",
+      "from": "ml-v1",
+      "to": "dl-v2",
+      "reason": "hash verified"
+    },
+    {
+      "time": "2026-12-14T06:55:56.849186+00:00",
+      "action": "rollback",
+      "from": "dl-v2",
+      "to": "ml-v1",
+      "reason": "hash verified"
+    }
+  ]
+}
